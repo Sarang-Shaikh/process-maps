@@ -1,5 +1,6 @@
 # :world_map: Process Maps
 
+[![Docs check](https://github.com/Sarang-Shaikh/process-maps/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/process-maps/actions/workflows/docs-check.yml)
 ![Maps](https://img.shields.io/badge/maps-5-0F766E?style=flat-square)
 ![Format](https://img.shields.io/badge/format-as--is%20and%20to--be-2563EB?style=flat-square)
 ![Diagrams](https://img.shields.io/badge/diagrams-Mermaid-475569?style=flat-square)
