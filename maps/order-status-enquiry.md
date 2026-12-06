@@ -41,7 +41,7 @@ flowchart TD
 | 7 | Ask supply team | Agent | Email | 3 min | 1 day | Partial | Milestones kept in spreadsheets |
 | 8 | Give status | Agent | Phone | 2 min | 0 | Full | Often no firm date to give |
 
-Agent path: 13 min touch, 4 systems. Made-to-order path adds 1 day of waiting.
+Agent path on a made-to-order enquiry: 11 min touch across 4 systems, plus 1 day of waiting on the supply team.
 
 ## 3. To-be
 
@@ -84,7 +84,7 @@ flowchart TD
 |---|---|---|---|
 | Order status contacts per 100 orders | 40 | 28 | Contact centre reporting |
 | Systems an agent opens per enquiry | 4 | 1 | Observation |
-| Agent handling time | 13 min | 5 min | Telephony |
+| Agent handling time | 11 min | 4 min | Telephony |
 | Long lead-time orders with an update every 14 days | 0% | 100% | Order service logs |
 
 A 30% reduction takes 40 contacts per 100 orders to 28.
