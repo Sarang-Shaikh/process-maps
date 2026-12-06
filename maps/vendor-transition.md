@@ -86,7 +86,7 @@ The transition is done when every row is Client and High.
 
 | Measure | Before | Target | Source |
 |---|---|---|---|
-| Steps the client controls | 2 of 7 | 9 of 9 | This map |
+| Steps the client controls | 2 of 7 | All steps | This map |
 | Elapsed days, small change | 22 | 8 | Change log |
 | Ownership rows at Client and High | 0 of 6 | 6 of 6 | Ownership map |
 | Defects found by customers | To be baselined | Down 50% | Support tickets |
